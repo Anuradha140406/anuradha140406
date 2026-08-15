@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-# Hey there, I'm Anuradha Rawat 👋
+# Hey there, I'm Anuradha. 👋
 
 ### BCA Student · Full Stack Web Developer · MERN Stack Enthusiast
 
